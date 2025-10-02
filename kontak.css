@@ -1,0 +1,42 @@
+/* Styling for the contact page */
+#contact {
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: var(--slate-light);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-item i {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-item:hover {
+    color: var(--secondary-color);
+    transform: translateY(-5px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .contact-item i {
+        font-size: 2.5rem;
+    }
+}
